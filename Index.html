@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fairy 18th Birthday</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+    font-family:'Poppins',sans-serif;
+    background: radial-gradient(circle at top, #3b0a5a, #14001f);
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* floating sparkles */
+.sparkle{
+    position:fixed;
+    width:6px;height:6px;
+    background:white;
+    border-radius:50%;
+    opacity:.7;
+    animation:float 8s linear infinite;
+}
+@keyframes float{
+    0%{transform:translateY(100vh) scale(0)}
+    50%{opacity:1}
+    100%{transform:translateY(-10vh) scale(1)}
+}
+
+header{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:40px;
+    background:linear-gradient(rgba(20,0,31,.6),rgba(20,0,31,.9)),
+               url('https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1974&auto=format&fit=crop') center/cover;
+}
+
+.hero-box{
+    backdrop-filter: blur(12px);
+    background:rgba(255,255,255,.08);
+    padding:50px;
+    border-radius:30px;
+    box-shadow:0 0 40px rgba(186,85,211,.4);
+    max-width:800px;
+}
+
+h1{
+    font-family:'Playfair Display',serif;
+    font-size:clamp(2.5rem,5vw,4rem);
+    color:#f3c6ff;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    font-size:1.2rem;
+    opacity:.9;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 30px;
+    border-radius:50px;
+    background:linear-gradient(45deg,#c77dff,#9d4edd);
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+.btn:hover{transform:scale(1.08)}
+
+section{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.section-title{
+    font-family:'Playfair Display',serif;
+    font-size:2.2rem;
+    color:#e0aaff;
+    margin-bottom:40px;
+}
+
+.card{
+    max-width:900px;
+    margin:auto;
+    padding:30px;
+    border-radius:25px;
+    background:rgba(255,255,255,.06);
+    backdrop-filter:blur(10px);
+    box-shadow:0 0 30px rgba(157,78,221,.25);
+}
+
+.details-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    margin-top:25px;
+}
+
+.detail-box{
+    background:rgba(0,0,0,.25);
+    padding:20px;
+    border-radius:18px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:18px;
+}
+
+.gallery img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+    border-radius:18px;
+    transition:.4s;
+}
+.gallery img:hover{transform:scale(1.05)}
+
+footer{
+    text-align:center;
+    padding:40px 20px;
+    background:#0d0015;
+    opacity:.8;
+}
+</style>
+</head>
+<body>
+
+<!-- sparkles -->
+<script>
+for(let i=0;i<25;i++){
+  const s=document.createElement('div');
+  s.className='sparkle';
+  s.style.left=Math.random()*100+'vw';
+  s.style.animationDelay=Math.random()*8+'s';
+  document.body.appendChild(s);
+}
+</script>
+
+<header>
+  <div class="hero-box">
+    <h1>✨ Isabella's Fairy 18th ✨</h1>
+    <p class="subtitle">A Magical Evening Under the Purple Stars</p>
+    <a href="#details" class="btn">View Invitation</a>
+  </div>
+</header>
+
+<section id="details">
+  <h2 class="section-title">Enchanted Celebration</h2>
+  <div class="card">
+    <p>Join us as we celebrate Isabella's magical journey into adulthood. Dress in your best fairy or formal purple attire and be part of this unforgettable night.</p>
+
+    <div class="details-grid">
+      <div class="detail-box">
+        <strong>📅 Date</strong><br>
+        June 15, 2026
+      </div>
+      <div class="detail-box">
+        <strong>⏰ Time</strong><br>
+        6:00 PM
+      </div>
+      <div class="detail-box">
+        <strong>📍 Venue</strong><br>
+        Crystal Garden Hall
+      </div>
+      <div class="detail-box">
+        <strong>👗 Dress Code</strong><br>
+        Fairy / Purple Formal
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Fairy Memories</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1504196606672-aef5c9cefc92?q=80&w=1974&auto=format&fit=crop">
+    <img src="https://images.unsplash.com/photo-1503264116251-35a269479413?q=80&w=1974&auto=format&fit=crop">
+    <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=1974&auto=format&fit=crop">
+    <img src="https://images.unsplash.com/photo-1529634896263-d1d3a5b57b9e?q=80&w=1974&auto=format&fit=crop">
+  </div>
+</section>
+
+<footer>
+  Made with ✨ for Isabella's 18th Birthday
+</footer>
+
+</body>
+</html>
